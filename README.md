@@ -1,2 +1,2 @@
-# yogesh-performance-predictor
+# student-performance-predictor
 ML project to predict student marks
